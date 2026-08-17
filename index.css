@@ -780,3 +780,35 @@ body::before {
     opacity: 0.9;
     z-index: -1;
 }
+
+/* Estilo para que el video sea responsivo */
+.doc-wrapper video {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    background: #000;
+}
+/* Hace que la tarjeta del video se ajuste al contenido en lugar de ocupar todo el ancho */
+.doc-section#video_final .doc-card {
+    display: inline-block;
+    width: 100%;
+    max-width: 960px; /* O el ancho máximo que prefieras para tu video */
+    margin: 0 auto;
+}
+
+/* Centra la tarjeta completa dentro de la columna central */
+.doc-section#video_final {
+    text-align: center;
+}
+
+/* Centra el texto de la etiqueta superior dentro de la tarjeta */
+.doc-section#video_final .doc-card-label {
+    justify-content: center;
+    text-align: center;
+}
+
+/* Asegura que el contenedor del video ocupe un espacio cómodo */
+.doc-section#video_final .video-wrapper {
+    margin: 15px auto;
+    width: 95%;
+}
